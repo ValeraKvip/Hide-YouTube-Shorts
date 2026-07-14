@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "No Shorts",
+  "name": "Hide YouTube Shorts",
   "version": "1.0.3",
   "description": "Hides YouTube Shorts and optional collaboration videos.",
   "homepage_url": "https://github.com/ValeraKvip/Hide-YouTube-Shorts",
@@ -12,7 +12,7 @@
   },
   "permissions": ["storage"],
   "action": {
-    "default_title": "No Shorts settings",
+    "default_title": "Hide YouTube Shorts settings",
     "default_popup": "settings.html",
     "default_icon": {
       "16": "icons/icon-16.png",
