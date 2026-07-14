@@ -1,4 +1,4 @@
-# No Shorts
+# Hide YouTube Shorts
 
 A small, local-only Chrome/Firefox extension that hides YouTube Shorts and,
 optionally, collaboration videos from feed pages.
